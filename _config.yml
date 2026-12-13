@@ -1,2 +1,5 @@
 title: Colson Reeve
 theme: jekyll-theme-cayman
+
+readme_index:
+  with_frontmatter: true

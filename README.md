@@ -24,6 +24,8 @@ In terms of organization, I thought it would be helpful to have a dataframe for 
 
 ## Question 2: Which common keywords show up most often in each colors of legendary creatures?
 
-##Question 3: What is the relationship between converted mana cost and total stats, and does the shape of the relationship differ by number of keywords?
-
 ![Keyword counts](keyword_counts.svg)
+
+## Question 3: What is the relationship between converted mana cost and total stats, and does the shape of the relationship differ by number of keywords?
+
+

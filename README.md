@@ -10,11 +10,11 @@ For some context about the game, cards in MTG can be any number of the game's 5 
 
 The questions my analysis explored were:
 
-Question 1: How are power and toughness of monocolored and colorless legendary creatures related to each other?
+**Question 1:** How are power and toughness of monocolored and colorless legendary creatures related to each other?
 
-Question 2: Which common keywords show up most often in each color of monocolored and colorless legendary creatures?
+**Question 2:** Which common keywords show up most often in each color of monocolored and colorless legendary creatures?
 
-Question 3: What is the relationship between converted mana cost and total stats, and does it differ by number of keywords?
+**Question 3:** What is the relationship between converted mana cost and total stats, and does it differ by number of keywords?
 
 Before analyzing the data, I applied some transformations, created new columns, and cleaned and organized my data. 
 

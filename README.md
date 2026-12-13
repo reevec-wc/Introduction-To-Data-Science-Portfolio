@@ -30,11 +30,15 @@ In terms of organization, I thought it would be helpful to have a dataframe for 
 
 My initial approach to answering this question was to examine the above scatterplot of power versus toughness. However,  I quickly realized that due to the nature of my dataset, a simple scatterplot did a poor job of capturing the complexity of the data. Specifically, since power and toughness are both discrete variables over relatively small ranges, it is likely that multiple cards will have the exact same power and toughness values. This meant that what appears to be a single point in the scatterplot could be any number of points. 
 
-In order to address this problem, I learned my first new technique for this project. I learned how to create a visualization called a bubble plot from the [Seaborn Documentation](https://seaborn.pydata.org/generated/seaborn.scatterplot.html). A bubble plot is like a scatterplot, but it scales the size and color of each visible point by how many total points have the same values. I also used seaborn to add a regresion line to the scatterplot.
+In order to address this problem, I learned my first new technique for this project. I learned how to create a visualization called a bubble plot from the [Seaborn Documentation](https://seaborn.pydata.org/generated/seaborn.scatterplot.html). A bubble plot is exactly like a scatterplot, but it scales the size and color of each visible point by how many total points have the same values. I also used seaborn to add a regresion line to the scatterplot.
 
 ![Bubble Plot](bubble_plot.svg).
 
 Examining the bubble plot and regression line, I observed what appeared to be a fairly strong, linear, increasing association between power and toughness. To test this more rigorously, I learned and implemented my second new technique &mdash; simple linear regression using linregress from scipy.stats, which I learned from the [scipy documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.linregress.html).
+
+*Put linear regression output here*
+
+The linregress method fit a model of: Toughness = 0.697*Power + 1.258. The slope coefficient means that for each one unit increase in power, we predict aa 0.697 unit increase in toughness. Furthermore, in statistical terms, the very small p value for the slope provides significant evidence of a linear association between power and toughness of colorless and monocolored legendary creatures.
 
 ## Question 2: Which common keywords show up most often in each colors of legendary creatures?
 

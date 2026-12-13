@@ -1,3 +1,7 @@
+---
+title: Introduction To Data Science Portfolio
+---
+
 # Final Project Overview
 
 For my final project, I analyzed card data from my favorite game, Magic: The Gathering. Specifically, I looked at monocolored and colorless legendary creatures. I obtained the data for this project from the [Scryfall API](https://scryfall.com/docs/api).

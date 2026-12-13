@@ -20,7 +20,7 @@ Before analyzing the data, I applied some transformations, created new columns, 
 
 The default values for colors was a list of that card's colors, which I converted to a string to make it more analysis friendly. If a card had color list ["Color"] I replaced that value with the string "Color", and if the list was empty, I replaced it with "C" for colorless. Additionally, for each column with values I planned to analyze mathematically, I converted its entries to numeric values. I then removed all rows with values that couldn't be converted to numerics. I also converted the keywords column into a list, then made a new column, num_keywords, to store the length of that list. Using the power and toughness columns, I created a new column, total_stats, which contained the sum of the two columns. 
 
-In terms of organization, I thought it would be helpful to have a dataframe for each unique color value. So I created a dictionary that stored each sub-frame. For instance, the value associated with key "W" is a dataframe composed of all rows of mtg_df where color is white.
+In terms of organization, I thought it would be helpful to have a dataframe for each unique color value. So I created a dictionary that stored each sub-frame. For instance, the value associated with key "W" is a dataframe composed of all rows of the main dataframe where color is white.
 
 # Data Analysis
 

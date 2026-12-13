@@ -10,11 +10,11 @@ For some context about the game, cards in MTG can be any number of the game's 5 
 
 The questions my analysis explored were:
 
-**Question 1:** How are power and toughness of monocolored and colorless legendary creatures related to each other?
+[**Question 1:**](#q1) How are power and toughness of monocolored and colorless legendary creatures related to each other?
 
-**Question 2:** Which common keywords show up most often in each color of monocolored and colorless legendary creatures?
+[**Question 2:**](#q2) Which common keywords show up most often in each color of monocolored and colorless legendary creatures?
 
-**Question 3:** What is the relationship between converted mana cost and total stats, and does it differ by number of keywords?
+[**Question 3:**](#q3) What is the relationship between converted mana cost and total stats, and does it differ by number of keywords?
 
 Before analyzing the data, I applied some transformations, created new columns, and cleaned and organized my data. 
 
@@ -25,6 +25,7 @@ In terms of organization, I thought it would be helpful to have a dataframe for 
 # Data Analysis
 
 ## Question 1: How are power and toughness of monocolored and colorless legendary creatures related to each other?
+{: #q1 }
 
 ![Power versus Toughness](PvT_scatterplot.svg)
 
@@ -41,9 +42,11 @@ Examining the bubble plot and regression line, I observed what appeared to be a 
 The linregress method fit a model of: Toughness = 0.697*Power + 1.258. The slope coefficient means that for each one unit increase in power, we predict aa 0.697 unit increase in toughness. Furthermore, in statistical terms, the very small p value for the slope provides significant evidence of a linear association between power and toughness of colorless and monocolored legendary creatures.
 
 ## Question 2: Which common keywords show up most often in each colors of legendary creatures?
+{: #q2 }
 
 ![Keyword counts](keyword_counts.svg)
 
 ## Question 3: What is the relationship between converted mana cost and total stats, and does the shape of the relationship differ by number of keywords?
+{: #q3 }
 
 

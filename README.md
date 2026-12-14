@@ -27,7 +27,7 @@ Examining the bubble plot and regression line, I observed what appeared to be a 
 
 ```
 Regression Equation: Toughness = 0.697*Power + 1.258
-Slope p-value = 0.0
+Slope p-value < 0.001
 R^2 = 0.432
 ```
 

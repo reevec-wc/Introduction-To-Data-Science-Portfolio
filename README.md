@@ -48,6 +48,8 @@ The linregress method fit a model of: Toughness = 0.697*Power + 1.258. In contex
 ## Question 2: Which common keywords show up most often in each colors of legendary creatures?
 {: #q2 }
 
+Since there were far too many keyword abilities to examine all of them, I examined a subset of the most common, found [here](https://magic.wizards.com/en/keyword-glossary).
+
 ![Keyword counts](keyword_counts.svg)
 
 ## Question 3: What is the relationship between converted mana cost and total stats, and does the shape of the relationship differ by number of keywords?

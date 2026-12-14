@@ -39,7 +39,7 @@ Examining the bubble plot and regression line, I observed what appeared to be a 
 
 *Put linear regression output here*
 
-The linregress method fit a model of: Toughness = 0.697*Power + 1.258. The slope coefficient means that for each one unit increase in power, we predict aa 0.697 unit increase in toughness. Furthermore, in statistical terms, the very small p value for the slope provides significant evidence of a linear association between power and toughness of colorless and monocolored legendary creatures.
+The linregress method fit a model of: Toughness = 0.697*Power + 1.258. In context, the slope coefficient means that for each one unit increase in power, we predict a 0.697 unit increase in toughness. Furthermore, in statistical terms, the very small p value for the slope provides significant evidence of a linear association between power and toughness of colorless and monocolored legendary creatures.
 
 ## Question 2: Which common keywords show up most often in each colors of legendary creatures?
 {: #q2 }

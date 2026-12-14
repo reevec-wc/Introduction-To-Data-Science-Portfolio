@@ -33,7 +33,7 @@ R^2 = 0.432
 
 In context, the slope coefficient means that for each one unit increase in power, we predict a 0.697 unit increase in toughness. Furthermore, in statistical terms, the very small p value for the slope provides significant evidence of a linear association between power and toughness of colorless and monocolored legendary creatures.
 
-## Question 2: Which common keywords show up most often in each colors of legendary creatures?
+## Question 2: Which common keywords show up most often in each color of monocolored and colorless legendary creatures?
 {: #q2 }
 
 Since there were far too many keyword abilities to examine all of them, I examined a subset of the most common, found [here](https://magic.wizards.com/en/keyword-glossary).
@@ -47,6 +47,6 @@ Based on the bar chart, Haste is most common in red, Vigilance in white, Menace 
 
 ![Lineplot4](cmc_vs_stats_by_kw_4plots.svg)
 
-Each individual line plot displays a generally increasing relationship between converted mana cost and total stats. However, the relationships for some keyword counts are strictly non-decreasing, like for cards with 1 and 3+ keywords, while some relationships contain occasional decreases, like for cards with 0 and 2 keywords. A limitation to consider is that since higher cost creatures are less common, the jaggedness of the plot in higher mana values may be due to noise rather than any genuine tendencies. 
+Each individual line plot displays a generally increasing relationship between converted mana cost and total stats. However, the relationships for some keyword counts are non-decreasing, like for cards with 1 and 3+ keywords, while some relationships contain occasional decreases, like for cards with 0 and 2 keywords. A limitation to consider is that since higher cost creatures are less common, the jaggedness of the plot in higher mana values may be due to noise rather than any genuine tendencies. 
 
 

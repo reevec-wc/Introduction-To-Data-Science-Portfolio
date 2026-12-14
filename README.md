@@ -31,7 +31,7 @@ In terms of organization, I thought it would be helpful to have a dataframe for 
 
 My initial approach to answering this question was to examine the above scatterplot of power versus toughness. However,  I quickly realized that due to the nature of my dataset, a simple scatterplot did a poor job of capturing the complexity of the data. Specifically, since power and toughness are both discrete variables over relatively small ranges, it is likely that multiple cards will have the exact same power and toughness values. This meant that what appears to be a single point in the scatterplot could be any number of points. 
 
-In order to address this problem, I learned my first new technique for this project. I learned how to create a visualization called a bubble plot from the [Seaborn Documentation](https://seaborn.pydata.org/generated/seaborn.scatterplot.html). A bubble plot is exactly like a scatterplot, but it scales the size and color of each visible point by how many total points have the same values. I also used seaborn to add a regresion line to the scatterplot.
+In order to address this problem, I learned my first new technique for this project. I learned how to create a visualization called a bubble plot from the [Seaborn documentation](https://seaborn.pydata.org/generated/seaborn.scatterplot.html). A bubble plot is exactly like a scatterplot, but it scales the size and color of each visible point by how many total points have the same values. I also used seaborn to add a regresion line to the scatterplot.
 
 ![Bubble Plot](bubble_plot.svg).
 

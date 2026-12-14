@@ -47,6 +47,6 @@ Haste is most common in red, Vigilance in white, Menace and Deathtouch in black,
 
 ![Lineplot4](cmc_vs_stats_by_kw_4plots.svg)
 
-Each individual line plot displays a generally increasing relationship between converted mana cost and total stats. However, the relationships for some keyword counts are strictly increasing, like for cards with 1 and 3+ keywords, while some relationships contain occasional decreases, like for cards with 0 and 2 keywords.
+Each individual line plot displays a generally increasing relationship between converted mana cost and total stats. However, the relationships for some keyword counts are strictly non-decreasing, like for cards with 1 and 3+ keywords, while some relationships contain occasional decreases, like for cards with 0 and 2 keywords.
 
 

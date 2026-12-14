@@ -21,7 +21,7 @@ The questions my analysis explored were:
 ## Question 1: How are power and toughness of monocolored and colorless legendary creatures related to each other?
 {: #q1 }
 
-![Bubble Plot](bubble_plot.svg).
+![Bubble Plot](bubble_plot.svg)
 
 Examining the bubble plot and regression line, I observed what appeared to be a fairly strong, linear, increasing association between power and toughness. To test this more rigorously, I used simple linear regression using linregress from scipy.stats, which I learned from the [SciPy documentation](https://docs.SciPy.org/doc/scipy/reference/generated/scipy.stats.linregress.html).
 

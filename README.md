@@ -63,7 +63,7 @@ I initially decided to create a single figure with a lineplot of Converted Mana 
 
 Examing a histogram of Number of Keywords, I noticed very few cards had more than 3 keywords. This led to me to group all cards with 3 or more keywords into a 3+ keyword category when looking at the individual trends.
 
-![Lineplot4](cmc_vs_stats_by_kw_4plot.svg)
+![Lineplot4](cmc_vs_stats_by_kw_4plots.svg)
 
 Each individual line plot displays a generally increasing relationship between converted mana cost and total stats. However, the relationships for some keyword counts are strictly increasing, like for cards with 1 and 3+ keywords, while some relationships contain occasional decreases, like for cards with 0 and 2 keywords.
 

@@ -26,12 +26,12 @@ The questions my analysis explored were:
 Examining the bubble plot and regression line, I observed what appeared to be a fairly strong, linear, increasing association between power and toughness. To test this more rigorously, I implemented simple linear regression with [SciPy's linregress](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.linregress.html), obtaining the following results:
 
 ```
-Regression Equation: Toughness = 0.695*Power + 1.261
+Regression Equation: Toughness = 0.709*Power + 1.216
 Slope p-value < 0.001
-R^2 = 0.432
+R^2 = 0.453
 ```
 
-In context, the slope coefficient means that for each one unit increase in power, we predict a 0.697 unit increase in toughness. Furthermore, in statistical terms, the very small p value for the slope provides significant evidence of a linear association between power and toughness of colorless and monocolored legendary creatures.
+In context, the slope coefficient means that for each one unit increase in power, we predict a 0.709 unit increase in toughness. Furthermore, in statistical terms, the very small p value for the slope provides significant evidence of a linear association between power and toughness of colorless and monocolored legendary creatures.
 
 ## Question 2: Which common keywords show up most often in each color of monocolored and colorless legendary creatures?
 {: #q2 }
@@ -40,13 +40,12 @@ Since there were far too many keyword abilities to examine all of them, I examin
 
 ![Keyword counts](keyword_counts.svg)
 
-Based on the bar chart, Haste is most common in red, Vigilance in white, Menace and Deathtouch in black, and Trample in green, with red close behind. White and blue are tied for most creatures with Flying, and Indestructible is distributed fairly evenly between the colors.
+Based on the bar chart, Haste is most common in red, Vigilance in white, Menace and Deathtouch in black, and Trample in green, with red second. White has the most creatures with Flying, followed closely by blue, and Indestructible is distributed fairly evenly between the colors.
 
 ## Question 3: What is the relationship between converted mana cost and total stats, and does the shape of the relationship differ by number of keywords?
 {: #q3 }
 
 ![Lineplot4](cmc_vs_stats_by_kw_2x2plots.svg)
 
-Each individual line plot displays a generally increasing relationship between converted mana cost and total stats. However, the relationships for some keyword counts are non-decreasing, like for cards with 1 and 3+ keywords, while some relationships contain occasional decreases, like for cards with 0 and 2 keywords. A limitation to consider is that since higher cost creatures are less common, the jaggedness of the plot in higher mana values may be due to noise rather than any genuine tendencies. 
-
+Each individual line plot displays a generally increasing relationship between converted mana cost and total stats. Only the 1-keyword trend never decreases, while the others exhibit decreases at some higher costs A limitation to consider is that since higher cost creatures are less common, the jaggedness of the plot in higher mana values may be due to noise rather than any genuine tendencies.
 

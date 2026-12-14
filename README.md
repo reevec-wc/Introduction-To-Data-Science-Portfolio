@@ -45,7 +45,7 @@ Based on the bar chart, Haste is most common in red, Vigilance in white, Menace 
 ## Question 3: What is the relationship between converted mana cost and total stats, and does the shape of the relationship differ by number of keywords?
 {: #q3 }
 
-![Lineplot4](cmc_vs_stats_by_kw_4plots.svg)
+![Lineplot4](cmc_vs_stats_by_kw_2x2plots.svg)
 
 Each individual line plot displays a generally increasing relationship between converted mana cost and total stats. However, the relationships for some keyword counts are non-decreasing, like for cards with 1 and 3+ keywords, while some relationships contain occasional decreases, like for cards with 0 and 2 keywords. A limitation to consider is that since higher cost creatures are less common, the jaggedness of the plot in higher mana values may be due to noise rather than any genuine tendencies. 
 

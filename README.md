@@ -23,7 +23,7 @@ The questions my analysis explored were:
 
 ![Bubble Plot](bubble_plot.svg)
 
-Examining the bubble plot and regression line, I observed what appeared to be a fairly strong, linear, increasing association between power and toughness. To test this more rigorously, I used simple linear regression using [SciPy's linregress](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.linregress.html):
+Examining the bubble plot and regression line, I observed what appeared to be a fairly strong, linear, increasing association between power and toughness. To test this more rigorously, I implemented simple linear regression with [SciPy's linregress](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.linregress.html), obtaining the following results:
 
 ```
 Regression Equation: Toughness = 0.697*Power + 1.258

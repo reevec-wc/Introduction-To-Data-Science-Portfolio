@@ -37,10 +37,11 @@ In order to address this problem, I learned my first new technique for this proj
 
 Examining the bubble plot and regression line, I observed what appeared to be a fairly strong, linear, increasing association between power and toughness. To test this more rigorously, I learned and implemented my second new technique &mdash; simple linear regression using linregress from scipy.stats, which I learned from the [scipy documentation](https://docs.SciPy.org/doc/scipy/reference/generated/scipy.stats.linregress.html).
 
-```text
+```
 Regression Equation: Toughness = 0.697*Power + 1.258
 Slope p-value = 0.0
-R^2 = 0.432```
+R^2 = 0.432
+```
 
 The linregress method fit a model of: Toughness = 0.697*Power + 1.258. In context, the slope coefficient means that for each one unit increase in power, we predict a 0.697 unit increase in toughness. Furthermore, in statistical terms, the very small p value for the slope provides significant evidence of a linear association between power and toughness of colorless and monocolored legendary creatures.
 

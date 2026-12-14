@@ -31,7 +31,7 @@ Slope p-value < 0.001
 R^2 = 0.453
 ```
 
-In context, the slope coefficient means that for each one unit increase in power, we predict a 0.709 unit increase in toughness. Furthermore, in statistical terms, the very small p value for the slope provides significant evidence of a linear association between power and toughness of colorless and monocolored legendary creatures.
+In context, the slope coefficient means that for each one unit increase in power, we predict a 0.709 unit increase in toughness. Furthermore the very small p value for the slope means that a relationship this strong would be very unlikely to occur by chance alone if the two variables weren't actually related.
 
 ## Question 2: Which common keywords show up most often in each color of monocolored and colorless legendary creatures?
 {: #q2 }

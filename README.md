@@ -40,7 +40,7 @@ Since there were far too many keyword abilities to examine all of them, I examin
 
 ![Keyword counts](keyword_counts.svg)
 
-Haste is most common in red, Vigilance in white, Menace and Deathtouch in black, and Trample in green, with red close behind. Flying is widespread, led by white and blue. 
+Based on the bar chart, Haste is most common in red, Vigilance in white, Menace and Deathtouch in black, and Trample in green, with red close behind. White and blue are tied for most creatures with Flying, and Indestructible is distributed fairly evenly between the colors.
 
 ## Question 3: What is the relationship between converted mana cost and total stats, and does the shape of the relationship differ by number of keywords?
 {: #q3 }

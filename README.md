@@ -40,7 +40,7 @@ Since there were far too many keyword abilities to examine all of them, I examin
 
 ![Keyword counts](keyword_counts.svg)
 
-Examining the bar chart, it appears that some keywords are most common in certain colors and some are are distributed more consistently. Haste and Vigilance, for instance, are most common in red and white legendary creatures respectively, whereas Indestructible appears fairly evenly between colors. Some abilities occur most frequently in several colors. Flying, for example, appears most in white and blue legendary creatures. Similarly, while Trample is most common in green, the number of red legendary creatures with trample is fairly similar, and both colors have much larger counts than the others. Additionally, some keywords are exclusive to a few colors, like Double Strike to red and white, Deathtouch to black and green, and Hexproof to blue and green 
+Haste is most common in red, Vigilance in white, Menace and Deathtouch in black, and Trample in green, with red close behind. Flying is widespread, led by white and blue. 
 
 ## Question 3: What is the relationship between converted mana cost and total stats, and does the shape of the relationship differ by number of keywords?
 {: #q3 }

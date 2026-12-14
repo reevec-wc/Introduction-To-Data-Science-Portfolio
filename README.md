@@ -55,4 +55,16 @@ Since there were far too many keyword abilities to examine all of them, I examin
 ## Question 3: What is the relationship between converted mana cost and total stats, and does the shape of the relationship differ by number of keywords?
 {: #q3 }
 
+![Lineplot1](cmc_vs_stats_by_kw_1plot.svg)
+
+I initially decided to create a single figure with a lineplot of Converted Mana Cost vs Total Stats for each value of Number of Keywords. However, the plot is quite crowded, making it difficult to examine the individual trends. Before I continued, I wanted make sure that &mdash; momentarily treating number of keywords as categorical  &mdash; each level had enough instances to be properly analyzed.
+
+![Histogram](kw_hist.svg)
+
+Examing a histogram of Number of Keywords, I noticed very few cards had more than 3 keywords. This led to me to group all cards with 3 or more keywords into a 3+ keyword category when looking at the individual trends.
+
+![Lineplot4](cmc_vs_stats_by_kw_4plot.svg)
+
+Each individual line plot displays a generally increasing relationship between converted mana cost and total stats. However, the relationships for some keyword counts are strictly increasing, like for cards with 1 and 3+ keywords, while some relationships contain occasional decreases, like for cards with 0 and 2 keywords.
+
 
